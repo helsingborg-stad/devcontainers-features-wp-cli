@@ -29,7 +29,7 @@ install_wp_cli() {
 
     wpCliDownloadUrl="https://github.com/wp-cli/wp-cli/releases/download/v${VERSION}/wp-cli-${VERSION}.phar"
 
-    wget --no-check-certificate -q "${wpCliDownloadUrl}" -O /usr/local/bin/wp
+    wget -q "${wpCliDownloadUrl}" -O /usr/local/bin/wp
     echo "${wpCliChecksum}  /usr/local/bin/wp" | sha256sum -c -
     chmod +x /usr/local/bin/wp
 }
