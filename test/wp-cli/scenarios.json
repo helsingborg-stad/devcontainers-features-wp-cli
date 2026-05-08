@@ -1,0 +1,10 @@
+{
+    "version_2_10_0": {
+        "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+        "features": {
+            "wp-cli": {
+                "version": "2.10.0"
+            }
+        }
+    }
+}
